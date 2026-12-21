@@ -10,12 +10,12 @@ use std::process::{exit, Command};
 /// 2x of the page's nominal 72 dpi; also used for regions without raster images.
 const MIN_DPI: f64 = 144.0;
 const JPEG_QUALITY: u32 = 85;
-const USAGE: &str = "usage: tk-crop <pdf> <page> <x0> <y0> <x1> <y1> <out.png|out.jpg>
+const USAGE: &str = "usage: tk crop <pdf> <page> <x0> <y0> <x1> <y1> <out.png|out.jpg>
   x0 y0 x1 y1: region as fractions of page width/height (0..1), origin top-left
   resolution: highest native ppi of raster images in the region, at least 144 dpi";
 
 fn fail(msg: &str) -> ! {
-    eprintln!("tk-crop: {msg}");
+    eprintln!("tk crop: {msg}");
     exit(1);
 }
 
